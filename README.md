@@ -25,11 +25,11 @@ affiliated with or endorsed by the authors of any cited work.
 
 ## ⚠️ A note on sources
 
-<sub> This repository draws inspiration from several excellent textbooks (see References). 
+<sub> <sub> This repository draws inspiration from several excellent textbooks (see References). 
 Purchasing and reading these books directly is **strongly encouraged** — they provide 
 the depth, context, and rigour that no repository can fully replace. What you find here 
 is one possible path through the material, built on the shoulders of those works. 
-Many other paths exist. </sub>
+Many other paths exist. </sub> </sub>
 ---
 
 ### 📚 References
